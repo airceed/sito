@@ -28,7 +28,7 @@
     if (!riquadro || riquadro.querySelector('iframe')) return;
     var f = document.createElement('iframe');
     f.src = riquadro.getAttribute('data-mappa');
-    f.title = 'Mappa delle sedi: IRCCS Ospedale San Raffaele a Milano e Studio Medico Cringoli a Vimodrone';
+    f.title = 'Mappa delle sedi: IRCCS Ospedale San Raffaele a Milano e Via Giuseppe Mazzini 6 a Vimodrone';
     f.loading = 'lazy';
     f.setAttribute('allowfullscreen', '');
     riquadro.classList.add('caricata');
