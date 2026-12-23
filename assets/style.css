@@ -295,7 +295,7 @@ footer .end{border-top:1px solid rgba(255,255,255,.12);width:var(--col);margin:0
 .semplice>h3.gruppo a:hover{text-decoration:underline}
 .semplice>h3.gruppo+.faq{margin-top:12px}
 .faq .fonte{margin:0 0 12px;font-weight:600}
-.cards.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));align-items:start}
+.cards.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
 .card .addr{color:var(--ink);font-size:16.5px;margin:4px 0 0}
 
 /* sedi */
@@ -303,10 +303,6 @@ footer .end{border-top:1px solid rgba(255,255,255,.12);width:var(--col);margin:0
 .card.sede .prenota{margin:auto 0 0;padding-top:20px}
 .card.sede .info{margin:10px 0 0;color:var(--mute);font-size:15.5px}
 .card.sede .mappa{margin:6px 0 0;font-size:15px}
-.card.sede .tariffe-tit{margin:20px 0 8px;color:var(--ink);font-weight:600;font-size:16px}
-.card.sede .tariffe{margin:0 0 6px;border-top:1px solid var(--line);font-size:15.5px;line-height:1.45}
-.card.sede .tariffe div{display:flex;justify-content:space-between;align-items:baseline;gap:18px;padding:9px 0;border-bottom:1px solid var(--line)}
-.card.sede .tariffe dd{margin:0;font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
 .mappa-sedi{margin:18px 0 0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--soft)}
 .mappa-sedi .mappa-vuota{padding:28px 26px;min-height:200px;display:flex;flex-direction:column;justify-content:center}
 .mappa-sedi .mappa-vuota p{margin:0 0 10px;max-width:46em}
